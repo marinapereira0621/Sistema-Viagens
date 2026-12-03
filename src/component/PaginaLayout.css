@@ -1,0 +1,29 @@
+
+.layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+.conteudo {
+    flex: 1;
+    min-width: 0;
+}
+
+.topo {
+    height: 75px;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.topo h2 {
+    color: #145c38;
+    font-size: 20px;
+}
+
+.conteudo-pagina {
+    padding: 30px;
+}

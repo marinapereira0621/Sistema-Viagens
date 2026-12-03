@@ -1,0 +1,9 @@
+
+#root {
+    min-height: 100vh;
+}
+
+.erro {
+    color: #dc3545;
+    margin: 15px 0;
+}

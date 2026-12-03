@@ -1,0 +1,45 @@
+
+.pagina-nova-viagem h1 {
+    color: #145c38;
+    margin-bottom: 8px;
+}
+
+.pagina-nova-viagem > p {
+    color: #64748b;
+    margin-bottom: 25px;
+}
+
+.form-viagem {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    max-width: 700px;
+    box-shadow: 0 3px 15px #0000000d;
+}
+
+.form-viagem textarea {
+    min-height: 100px;
+    resize: vertical;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+.form-viagem textarea:focus {
+    outline: none;
+    border-color: #16834a;
+}
+
+.botoes-form {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.mensagem-form {
+    color: #dc3545;
+    font-weight: 600;
+}

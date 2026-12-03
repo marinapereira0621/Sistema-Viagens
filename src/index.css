@@ -1,0 +1,59 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f1f5f2;
+    color: #334155;
+}
+
+button, input, textarea {
+    font-family: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+h1, h2, h3 {
+    font-weight: 700;
+}
+
+@media (max-width: 700px) {
+    .layout {
+        flex-direction: column;
+    }
+
+    .menu-lateral {
+        width: 100%;
+        min-height: auto;
+    }
+
+    .menu-lateral nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .topo {
+        padding: 12px;
+        height: auto;
+        gap: 10px;
+    }
+
+    .topo h2 {
+        font-size: 15px;
+    }
+
+    .conteudo-pagina {
+        padding: 15px;
+    }
+
+    .cabecalho-viagens {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}

@@ -1,0 +1,25 @@
+
+.campo-texto {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    margin-bottom: 16px;
+}
+
+.campo-texto label {
+    font-weight: 600;
+    color: #334155;
+}
+
+.campo-texto input {
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+}
+
+.campo-texto input:focus {
+    border-color: #16834a;
+    box-shadow: 0 0 0 2px #16834a22;
+}
