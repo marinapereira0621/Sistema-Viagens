@@ -1,6 +1,4 @@
-
 import './Botao.css'
-
 function Botao({ children, onClick, tipo = 'button', cor = 'verde' }) {
     return (
         <button
@@ -12,5 +10,4 @@ function Botao({ children, onClick, tipo = 'button', cor = 'verde' }) {
         </button>
     )
 }
-
 export default Botao

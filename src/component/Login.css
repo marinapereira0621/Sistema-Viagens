@@ -7,7 +7,6 @@
     background: linear-gradient(135deg, #145c38, #8bd6a6);
     padding: 20px;
 }
-
 .login-card {
     width: 100%;
     max-width: 400px;
@@ -16,23 +15,19 @@
     border-radius: 16px;
     box-shadow: 0 10px 30px #0002;
 }
-
 .login-card h1 {
     color: #145c38;
     text-align: center;
     margin-bottom: 8px;
 }
-
 .login-card p {
     text-align: center;
     color: #64748b;
     margin-bottom: 25px;
 }
-
 .login-card button {
     width: 100%;
 }
-
 .login-card .mensagem-erro {
     color: #dc3545;
     font-size: 14px;
